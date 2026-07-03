@@ -65,4 +65,3 @@ jobs:
 
       - name: Run htmlhint
         run: npx htmlhint build/
-# something
